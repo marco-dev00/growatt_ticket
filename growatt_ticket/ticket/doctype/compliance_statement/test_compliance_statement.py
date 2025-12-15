@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class TestDistributor(FrappeTestCase):
+class TestComplianceStatement(FrappeTestCase):
 	pass

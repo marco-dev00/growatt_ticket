@@ -5,5 +5,5 @@
 from frappe.model.document import Document
 
 
-class ChildTrackerTable(Document):
+class ServiceProtocol(Document):
 	pass

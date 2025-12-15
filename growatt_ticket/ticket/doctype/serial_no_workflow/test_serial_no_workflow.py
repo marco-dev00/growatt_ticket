@@ -5,5 +5,5 @@
 from frappe.tests.utils import FrappeTestCase
 
 
-class TestUF(FrappeTestCase):
+class TestSerialNoWorkflow(FrappeTestCase):
 	pass

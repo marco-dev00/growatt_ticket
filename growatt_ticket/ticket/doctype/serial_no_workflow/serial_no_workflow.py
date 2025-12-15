@@ -5,5 +5,5 @@
 from frappe.model.document import Document
 
 
-class Distributor(Document):
+class SerialNoWorkflow(Document):
 	pass

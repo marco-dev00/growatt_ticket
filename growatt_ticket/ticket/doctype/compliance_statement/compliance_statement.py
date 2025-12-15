@@ -5,5 +5,5 @@
 from frappe.model.document import Document
 
 
-class UF(Document):
+class ComplianceStatement(Document):
 	pass
